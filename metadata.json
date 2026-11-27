@@ -1,0 +1,8 @@
+{
+  "name": "ClearBreath — Urban Air Quality Assistant",
+  "description": "Personalized winter smog and urban air quality advisor helping families reduce indoor PM2.5 exposure and community emissions with transparent impact breakdowns.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
